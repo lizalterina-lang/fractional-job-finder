@@ -1,4 +1,4 @@
-// Автоматически сгенерировано: 27.11.2026 17:02
+// Автоматически сгенерировано: 28.11.2026 15:52
 // Запусти 'python3 scraper.py' для обновления
 
 const LIVE_JOBS = [
@@ -48,50 +48,20 @@ const LIVE_JOBS = [
     "watch_company": false
   },
   {
-    "id": "WeWorkRemotely-mercuryproduct-marketing-manager---banking---payme",
+    "id": "WeWorkRemotely-elevenlabsb2b-marketing---france",
     "source": "WeWorkRemotely",
-    "title": "Product Marketing Manager - Banking & Payments",
-    "company": "Mercury",
+    "title": "B2B Marketing - France",
+    "company": "ElevenLabs",
     "location": "Remote",
     "region": "Remote",
     "format": "full-time",
-    "url": "https://weworkremotely.com/remote-jobs/mercury-product-marketing-manager-banking-payments",
+    "url": "https://weworkremotely.com/remote-jobs/elevenlabs-b2b-marketing-france",
     "tags": [],
-    "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n\n\nIn 1933, Harry Beck introduced a radically different map of the London Underground. Rather than faithfully depicting the geography of London, he simplified the sprawling transit network into clean lines, clear connections, and a system that anyone could navigate. Distances were distorted, angles",
-    "date": "Fri, 27 Nov 2026 06:03:16 +0000",
-    "salary": "",
-    "watch_company": false
-  },
-  {
-    "id": "WeWorkRemotely-rubrik-job-boardregional-manager--channel-central",
-    "source": "WeWorkRemotely",
-    "title": "Regional Manager, Channel Central",
-    "company": "Rubrik Job Board",
-    "location": "Remote",
-    "region": "Remote",
-    "format": "full-time",
-    "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-regional-manager-channel-central",
-    "tags": [],
-    "description": "Headquarters: Remote - Central US\n\n\nAs the&nbsp;Regional Manager, Channels - Central Region, you will be responsible for leading, scaling, and driving the channel go-to-market (GTM) strategy across a high-growth territory spanning the Central United States. You will recruit, mentor, and elevate a team of Channel Development Managers (CDMs) who cultivate strategic relationships with key regional pa",
-    "date": "Fri, 27 Nov 2026 06:02:42 +0000",
-    "salary": "",
-    "watch_company": false
-  },
-  {
-    "id": "WeWorkRemotely-abnormaldata-strategy-operations-manager",
-    "source": "WeWorkRemotely",
-    "title": "Data Strategy Operations Manager",
-    "company": "Abnormal",
-    "location": "Remote",
-    "region": "Remote",
-    "format": "full-time",
-    "url": "https://weworkremotely.com/remote-jobs/abnormal-data-strategy-operations-manager",
-    "tags": [],
-    "description": "Headquarters: Remote - USA\n\n\nAbout the Role\nAs the Data Strategy and Operations Manager at Abnormal AI, you will own our go-to-market data quality strategy and serve as the steward of data across Salesforce and the systems around it. You will design the processes, controls, and intelligent workflows that keep data accurate, enriched, and trusted at scale, so Sales, Marketing, Customer Success, and",
-    "date": "Fri, 27 Nov 2026 06:02:03 +0000",
+    "description": "Headquarters: France\n\n\nAbout ElevenLabsElevenLabs is an AI research and product company transforming how we interact with technology.We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent,",
+    "date": "Sat, 28 Nov 2026 11:00:41 +0000",
     "salary": "",
     "watch_company": false
   }
 ];
 
-const LAST_UPDATED = "27.11.2026 17:02";
+const LAST_UPDATED = "28.11.2026 15:52";
