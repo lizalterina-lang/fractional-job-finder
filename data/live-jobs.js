@@ -1,22 +1,7 @@
-// Автоматически сгенерировано: 28.11.2026 15:52
+// Автоматически сгенерировано: 29.11.2026 15:55
 // Запусти 'python3 scraper.py' для обновления
 
 const LIVE_JOBS = [
-  {
-    "id": "WeWorkRemotely-okxhead-of-marketing-compliance",
-    "source": "WeWorkRemotely",
-    "title": "Head of Marketing Compliance",
-    "company": "OKX",
-    "location": "Remote",
-    "region": "Remote",
-    "format": "full-time",
-    "url": "https://weworkremotely.com/remote-jobs/okx-head-of-marketing-compliance",
-    "tags": [],
-    "description": "Headquarters: Remote Roles - EMEA\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWho We Are\n\n\n\n\nAt OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\nOKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by h",
-    "date": "Thu, 26 Nov 2026 18:31:42 +0000",
-    "salary": "",
-    "watch_company": false
-  },
   {
     "id": "WeWorkRemotely-databrickslakebase-sales-specialist--nordics",
     "source": "WeWorkRemotely",
@@ -48,20 +33,50 @@ const LIVE_JOBS = [
     "watch_company": false
   },
   {
-    "id": "WeWorkRemotely-elevenlabsb2b-marketing---france",
+    "id": "WeWorkRemotely-affirmdirector--key-accounts-sales",
     "source": "WeWorkRemotely",
-    "title": "B2B Marketing - France",
-    "company": "ElevenLabs",
+    "title": "Director, Key Accounts Sales",
+    "company": "Affirm",
     "location": "Remote",
     "region": "Remote",
     "format": "full-time",
-    "url": "https://weworkremotely.com/remote-jobs/elevenlabs-b2b-marketing-france",
+    "url": "https://weworkremotely.com/remote-jobs/affirm-director-key-accounts-sales",
     "tags": [],
-    "description": "Headquarters: France\n\n\nAbout ElevenLabsElevenLabs is an AI research and product company transforming how we interact with technology.We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent,",
-    "date": "Sat, 28 Nov 2026 11:00:41 +0000",
+    "description": "Headquarters: Remote UK\n\n\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.About the Revenue team The Revenue team drives Affirm’s top-line growth through strategic partnerships, pricing, and go-to-market execution. We acquire, retain, and expand merchant relationships a",
+    "date": "Sun, 29 Nov 2026 06:01:05 +0000",
+    "salary": "",
+    "watch_company": false
+  },
+  {
+    "id": "WeWorkRemotely-keeper-securitygtm-systems-manager",
+    "source": "WeWorkRemotely",
+    "title": "GTM Systems Manager",
+    "company": "Keeper Security",
+    "location": "Remote",
+    "region": "Remote",
+    "format": "full-time",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-gtm-systems-manager",
+    "tags": [],
+    "description": "Headquarters: Remote, US\n\n\nKeeper Security is hiring a hands-on and solutions-oriented GTM Systems Manager to design, build and optimize the systems that support the go-to-market organization. This role will own Salesforce administration and development, automation, territory management, quoting, integrations and release management to help Keeper scale its revenue operations, and report to the Dir",
+    "date": "Sat, 28 Nov 2026 18:32:36 +0000",
+    "salary": "",
+    "watch_company": false
+  },
+  {
+    "id": "Jobicy-grafana-labssenior-product-marketing-manager---uk-",
+    "source": "Jobicy",
+    "title": "Senior Product Marketing Manager | UK | Remote",
+    "company": "Grafana Labs",
+    "location": "UK",
+    "region": "UK",
+    "format": "full-time",
+    "url": "https://jobicy.com/jobs/157765-senior-product-marketing-manager-uk-remote",
+    "tags": [],
+    "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving&hellip; Grafana Labs",
+    "date": "2026-11-29T03:30:28+00:00",
     "salary": "",
     "watch_company": false
   }
 ];
 
-const LAST_UPDATED = "28.11.2026 15:52";
+const LAST_UPDATED = "29.11.2026 15:55";
