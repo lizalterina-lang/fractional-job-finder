@@ -1,4 +1,4 @@
-// Автоматически сгенерировано: 25.12.2026 14:22
+// Автоматически сгенерировано: 26.12.2026 13:51
 // Запусти 'python3 scraper.py' для обновления
 
 const LIVE_JOBS = [
@@ -18,19 +18,19 @@ const LIVE_JOBS = [
     "watch_company": false
   },
   {
-    "id": "WeWorkRemotely-podcasthubpodcast-distribution---growth-manager",
-    "source": "WeWorkRemotely",
-    "title": "Podcast Distribution & Growth Manager",
-    "company": "podcasthub",
-    "location": "Remote",
-    "region": "Remote",
+    "id": "Jobicy-gitlabsenior-regional-marketing-manager",
+    "source": "Jobicy",
+    "title": "Senior Regional Marketing Manager",
+    "company": "GitLab",
+    "location": "South Korea",
+    "region": "South Korea",
     "format": "full-time",
-    "url": "https://weworkremotely.com/remote-jobs/podcasthub-podcast-distribution-growth-manager?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+    "url": "https://jobicy.com/jobs/171642-senior-regional-marketing-manager",
     "tags": [],
-    "description": "Headquarters: UAE,DUBAI \n    URL: http://podcasthub.ae\n\n\nWe're looking for the person who takes a finished episode and makes it **reach and grow an audience**. You'll own how our shows perform on YouTube, Spotify and Apple — the titles, thumbnails, chapters, publishing, and the short-form that pulls new viewers in. We handle production in Dubai; you own distribution and growth. We're hiring in the",
-    "date": "Mon, 19 Oct 2026 14:45:59 +0000",
+    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
+    "date": "2026-12-25T21:23:07+00:00",
     "salary": "",
-    "watch_company": false
+    "watch_company": true
   },
   {
     "id": "Remote OK-garden3dhead-of-marketing---communications",
@@ -55,4 +55,4 @@ const LIVE_JOBS = [
   }
 ];
 
-const LAST_UPDATED = "25.12.2026 14:22";
+const LAST_UPDATED = "26.12.2026 13:51";
