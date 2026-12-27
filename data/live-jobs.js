@@ -1,4 +1,4 @@
-// Автоматически сгенерировано: 26.12.2026 13:51
+// Автоматически сгенерировано: 27.12.2026 14:05
 // Запусти 'python3 scraper.py' для обновления
 
 const LIVE_JOBS = [
@@ -16,21 +16,6 @@ const LIVE_JOBS = [
     "date": "Thu, 17 Dec 2026 16:06:01 +0000",
     "salary": "",
     "watch_company": false
-  },
-  {
-    "id": "Jobicy-gitlabsenior-regional-marketing-manager",
-    "source": "Jobicy",
-    "title": "Senior Regional Marketing Manager",
-    "company": "GitLab",
-    "location": "South Korea",
-    "region": "South Korea",
-    "format": "full-time",
-    "url": "https://jobicy.com/jobs/171642-senior-regional-marketing-manager",
-    "tags": [],
-    "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built int",
-    "date": "2026-12-25T21:23:07+00:00",
-    "salary": "",
-    "watch_company": true
   },
   {
     "id": "Remote OK-garden3dhead-of-marketing---communications",
@@ -55,4 +40,4 @@ const LIVE_JOBS = [
   }
 ];
 
-const LAST_UPDATED = "26.12.2026 13:51";
+const LAST_UPDATED = "27.12.2026 14:05";
