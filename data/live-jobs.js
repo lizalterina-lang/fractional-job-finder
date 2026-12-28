@@ -1,4 +1,4 @@
-// Автоматически сгенерировано: 27.12.2026 14:05
+// Автоматически сгенерировано: 28.12.2026 17:21
 // Запусти 'python3 scraper.py' для обновления
 
 const LIVE_JOBS = [
@@ -12,7 +12,7 @@ const LIVE_JOBS = [
     "format": "full-time",
     "url": "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
     "tags": [],
-    "description": "Headquarters: New York City\n    URL: https://garden3d.net/\n\n\nWe are hiring a Head of Marketing &amp; Communications to tell the garden3d story across the internet, from wherever in the world you happen to be.\nMore details if you check our original job posting link\nAbout garden3d\nWe are worker owned creative collective, innovating on everything from brands and IRL communities to IoT devices and cro",
+    "description": "Headquarters: New York City\n    URL: https://garden3d.net/\n\n\nWe are hiring a Head of Marketing &amp; Communications to tell the garden3d story across the internet, from wherever in the world you happen to be.\nMore details if you check our original job posting linkhttps://garden3d.notion.site/Head-of-Marketing-Communications-399131fea2c781afaa2bd634c3c77ec9?source=copy_linkCopy this link to apply d",
     "date": "Thu, 17 Dec 2026 16:06:01 +0000",
     "salary": "",
     "watch_company": false
@@ -40,4 +40,4 @@ const LIVE_JOBS = [
   }
 ];
 
-const LAST_UPDATED = "27.12.2026 14:05";
+const LAST_UPDATED = "28.12.2026 17:21";
